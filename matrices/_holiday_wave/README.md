@@ -1,6 +1,6 @@
 # Contact Matrices
 
-This folder contains preliminary estimates of M-matrices and F-matrices for Epistorm-Mix holiday wave (December 20, 2024 - January 6, 2025).
+This folder contains **preliminary** estimates of M-matrices and F-matrices for Epistorm-Mix holiday wave (December 20, 2024 - January 6, 2025).
 Contact matrices are based on imputed data (code and data will be posted soon).
 
 ## Matrix (M-matrices)
